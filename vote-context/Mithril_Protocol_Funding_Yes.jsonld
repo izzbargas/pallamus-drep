@@ -1,0 +1,56 @@
+{
+  "@context": {
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP100:body",
+      "@context": {
+        "references": {
+          "@id": "CIP100:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP100:referenceHash",
+              "@context": {
+                "hashDigest": "CIP100:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "comment": "CIP100:comment",
+        "externalUpdates": {
+          "@id": "CIP100:externalUpdates",
+          "@context": {
+            "title": "CIP100:update-title",
+            "uri": "CIP100:uri"
+          }
+        }
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [],
+  "body": {
+    "comment": "Voting Rationale — YES\n\nGovernance Action: Withdraw ₳2,317,500 for Mithril Protocol continuous development and maintenance.\n\nI vote YES on this treasury withdrawal because I consider the continued development and maintenance of the Mithril Protocol a worthwhile investment in Cardano's foundational infrastructure and long-term sustainability.\n\nMithril plays an important role in improving the efficiency, accessibility, and scalability of the Cardano ecosystem. Through stake-based cryptographic certification, Mithril enables more efficient node bootstrapping and blockchain data verification, reducing the computational and operational barriers associated with independent participation in the network.\n\nReducing these barriers is particularly important to Cardano's commitment to decentralization. A blockchain cannot fully realize its decentralized ambitions if participation becomes increasingly burdensome from a technical or economic standpoint.\n\nFurthermore, Mithril provides infrastructure upon which developers, wallet providers, stake pool operators, and other ecosystem participants can build more efficient services and applications.\n\nAs a DRep, I believe there is a fundamental distinction between allocating Treasury funds toward speculative commercial ventures and investing in the development and maintenance of infrastructure that serves the broader ecosystem. Mithril falls within the latter category.\n\nFiscal prudence should not be confused with austerity. Responsible treasury stewardship requires us not only to safeguard our collective resources but also to recognize when their expenditure is necessary to preserve and advance the ecosystem they were intended to support.\n\nAllowing established infrastructure to deteriorate or development to stagnate risks undermining previous investments and potentially incurring greater costs in the future. Continuity in development is essential to maintaining Cardano's technological competitiveness and operational maturity.\n\nHowever, my support does not constitute an unconditional endorsement of future funding requests. I expect transparent financial reporting, measurable deliverables, demonstrable progress, and accountability throughout the funded period. Each subsequent treasury withdrawal must be evaluated independently on its merits.\n\nUltimately, the Cardano Treasury should serve as an instrument for the sustainable advancement of the network, its infrastructure, and its community.\n\nWe cannot reasonably aspire to greater adoption, scalability, and decentralization while neglecting the foundational technologies that make those objectives achievable.\n\nFor these reasons, and in accordance with my commitment to responsible treasury stewardship, decentralization, and the sustainable development of Cardano, I vote YES."
+  },
+  "hashAlgorithm": "blake2b-256"
+}
