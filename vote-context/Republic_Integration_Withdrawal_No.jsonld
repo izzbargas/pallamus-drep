@@ -1,0 +1,56 @@
+{
+  "@context": {
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP100:body",
+      "@context": {
+        "references": {
+          "@id": "CIP100:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP100:referenceHash",
+              "@context": {
+                "hashDigest": "CIP100:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "comment": "CIP100:comment",
+        "externalUpdates": {
+          "@id": "CIP100:externalUpdates",
+          "@context": {
+            "title": "CIP100:update-title",
+            "uri": "CIP100:uri"
+          }
+        }
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [],
+  "body": {
+    "comment": "Withdraw ₳3,120,000 for Republic Integration: Wallet & Token Management\n\nVote: NO\n\nWhile I recognize the potential benefits of integrating Cardano into Republic's regulated investment and token management infrastructure, I remain unconvinced that the proposed treasury expenditure of ₳3,120,000 is sufficiently justified.\n\nCardano must exercise greater fiscal discipline when allocating treasury resources to commercial enterprises, particularly where the resulting infrastructure directly enhances their existing business offerings.\n\nMy concern is not with Republic as a company, nor with the integration itself, but with the long-term value proposition for Cardano and its community.\n\nWe must learn from previous funding experiences and avoid arrangements in which commercial entities receive community funding without sufficient assurances of sustained participation, measurable adoption and long-term economic benefits to the ecosystem.\n\nWhile the proposal establishes technical delivery milestones, successful integration alone does not guarantee meaningful adoption, increased network activity or sustainable economic value.\n\nI would welcome a revised proposal that adequately addresses:\n\nRepublic's own financial contribution toward the integration.\n\nLong-term operational and maintenance commitments.\n\nMeasurable adoption and economic performance objectives.\n\nDemonstrable benefits to the Cardano ecosystem.\n\nContractual safeguards protecting the community's investment.\n\nGiven current market conditions and the broader concerns surrounding treasury sustainability, I believe we must apply greater scrutiny to discretionary expenditures and commercial integrations.\n\nThe Cardano treasury is a community resource, not a venture capital fund. Commercial partnerships should be structured around mutual investment, shared risk and measurable benefits.\n\nI remain open to future collaboration with Republic under terms that better demonstrate long-term value and protect the interests of the Cardano community.\n\nFor these reasons, I vote NO.\n\nPallamus | Independent Cardano DRep"
+  },
+  "hashAlgorithm": "blake2b-256"
+}
