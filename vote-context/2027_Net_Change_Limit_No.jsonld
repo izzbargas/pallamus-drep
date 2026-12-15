@@ -1,0 +1,56 @@
+{
+  "@context": {
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP100:body",
+      "@context": {
+        "references": {
+          "@id": "CIP100:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP100:referenceHash",
+              "@context": {
+                "hashDigest": "CIP100:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "comment": "CIP100:comment",
+        "externalUpdates": {
+          "@id": "CIP100:externalUpdates",
+          "@context": {
+            "title": "CIP100:update-title",
+            "uri": "CIP100:uri"
+          }
+        }
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [],
+  "body": {
+    "comment": "2027 Net Change Limit (NCL) and Domain Spending Allocations\n\nVote: NO\n\nWhile I recognize the importance of continued investment in Cardano's infrastructure, research, development, adoption and ecosystem growth, I cannot support the proposed Net Change Limit of ₳520 million for 2027.\n\nWith projected annual treasury inflows of approximately ₳245 million, the proposed NCL would permit expenditures exceeding projected inflows by ₳275 million, potentially depleting approximately 19% of existing treasury reserves within a single year.\n\nAlthough the NCL establishes a spending ceiling rather than directly authorizing withdrawals, I believe establishing such a high ceiling without sufficient fiscal justification exposes the treasury to unnecessary risk.\n\nThe current economic environment demands greater fiscal discipline, careful prioritization and measurable returns on treasury-funded initiatives. Declining ADA valuations should encourage greater operational efficiency rather than justify increasingly large treasury allocations.\n\nI would instead support consideration of a more fiscally sustainable NCL of ₳270 million, which, under current projections, would limit potential net treasury depletion to approximately ₳25 million while maintaining meaningful investment in essential infrastructure and ecosystem development.\n\nTreasury sustainability must remain a fundamental consideration in every funding decision. Our responsibility as DReps extends beyond addressing immediate ecosystem needs. We must also preserve Cardano's ability to finance innovation, remain competitive and sustain its independence for generations to come.\n\nThe treasury is a finite community resource, not an unrestricted source of capital.\n\nMy opposition to this governance action is not opposition to Cardano's growth. It is a commitment to responsible stewardship, long-term sustainability and accountability to the community I represent.\n\nFor these reasons, I vote NO.\n\nPallamus | Independent Cardano DRep"
+  },
+  "hashAlgorithm": "blake2b-256"
+}
